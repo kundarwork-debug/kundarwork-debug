@@ -76,13 +76,27 @@ My focus is on **clarity, usefulness, and thoughtful user experience** rather th
 
 ### GitHub Activity
 
+<!-- Light / Dark mode adaptive stats -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kundarwork-debug&show_icons=true&hide_border=true&theme=dark&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" height="165" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kundarwork-debug&layout=compact&hide_border=true&theme=dark&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" height="165" alt="Top languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=kundarwork-debug&show_icons=true&hide_border=true&theme=dark&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=kundarwork-debug&show_icons=true&hide_border=true&theme=default&bg_color=FFFFFF&title_color=0969DA&icon_color=0969DA&text_color=24292F" />
+    <img src="https://github-readme-stats.vercel.app/api?username=kundarwork-debug&show_icons=true&hide_border=true&theme=default" height="165" alt="GitHub stats" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=kundarwork-debug&layout=compact&hide_border=true&theme=dark&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=kundarwork-debug&layout=compact&hide_border=true&theme=default&bg_color=FFFFFF&title_color=0969DA&text_color=24292F" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kundarwork-debug&layout=compact&hide_border=true&theme=default" height="165" alt="Top languages" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=kundarwork-debug&theme=dark&hide_border=true&background=0D1117&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com?user=kundarwork-debug&theme=dark&hide_border=true&background=0D1117&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com?user=kundarwork-debug&theme=default&hide_border=true&background=FFFFFF&stroke=E1E4E8&ring=0969DA&fire=0969DA&currStreakLabel=0969DA" />
+    <img src="https://github-readme-streak-stats.herokuapp.com?user=kundarwork-debug&theme=default&hide_border=true" alt="GitHub streak" />
+  </picture>
 </p>
 
 ---
